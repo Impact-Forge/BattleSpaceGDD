@@ -8,6 +8,7 @@
 
 - [**Game Overview**]({{ site.baseurl }}/docs/game-overview) - Core vision and concept
 - [**Lean GDD**]({{ site.baseurl }}/docs/battlespace-lean-gdd) - 12-month roadmap
+- [**Lean GDD Timeline**]({{ site.baseurl }}/docs/battlespace-gdd-timeline) - Month 11 to Early Access tracker (goals, DoD, KPIs, gates)
 - [**Marketing Strategy**]({{ site.baseurl }}/docs/battlespace-marketing-strategy) - Go-to-market plan
 
 ---
